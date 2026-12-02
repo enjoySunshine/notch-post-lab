@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 610" width="760" height="610" xmlns="http://www.w3.org/2000/svg">
+  <!-- Old marching-squares rings from the twelve post heights, left untouched. -->
+  <g class="rings">
+    <path d="M485,80L455,230L455,380L380,455L317.5,380L365,230L305,80L380,5L485,80Z" fill="none" stroke="#bdbdbd" stroke-width="1.2"></path>
+    <path d="M425,380L380,455L342.5,380L380,267.5L425,380Z" fill="none" stroke="#bdbdbd" stroke-width="1.2"></path>
+    <path d="M455,80L380,205L326.43,80L380,5L455,80Z" fill="none" stroke="#bdbdbd" stroke-width="1.2"></path>
+    <path d="M395,380L380,455L367.5,380L380,342.5L395,380Z" fill="none" stroke="#bdbdbd" stroke-width="1.2"></path>
+    <path d="M425,80L380,155L347.86,80L380,5L425,80Z" fill="none" stroke="#bdbdbd" stroke-width="1.2"></path>
+  </g>
+  <g class="posts">
+    <circle class="post" cx="155" cy="455" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="155" y="417" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">2</text>
+    <circle class="peak-ring" cx="305" cy="455" r="35" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <circle class="post" cx="305" cy="455" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="305" y="408" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">8</text>
+    <circle class="post" cx="455" cy="455" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="455" y="417" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">3</text>
+    <circle class="post" cx="605" cy="455" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="605" y="417" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">2</text>
+    <circle class="post" cx="155" cy="305" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="155" y="267" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">1</text>
+    <circle class="post" cx="305" cy="305" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <line class="sign" x1="283" y1="305" x2="313" y2="305" stroke="#1a1a1a" stroke-width="5" stroke-linecap="round"></line>
+    <text class="height" x="305" y="267" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">6</text>
+    <circle class="post" cx="455" cy="305" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="455" y="267" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">5</text>
+    <circle class="post" cx="605" cy="305" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="605" y="267" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">1</text>
+    <circle class="post" cx="155" cy="155" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="155" y="117" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">2</text>
+    <circle class="peak-ring" cx="305" cy="155" r="35" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <circle class="post" cx="305" cy="155" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="305" y="108" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">9</text>
+    <circle class="post" cx="455" cy="155" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="455" y="117" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">4</text>
+    <circle class="post" cx="605" cy="155" r="26" fill="#ffffff" stroke="#1a1a1a" stroke-width="2"></circle>
+    <text class="height" x="605" y="117" font-family="sans-serif" font-size="22" fill="#1a1a1a" text-anchor="middle">2</text>
+  </g>
+</svg>
